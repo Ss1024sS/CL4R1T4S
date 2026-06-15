@@ -1,3 +1,9 @@
+# Mirror notice
+
+This repository is a **public mirror** of [`elder-plinius/CL4R1T4S`](https://github.com/elder-plinius/CL4R1T4S), originally created by **Pliny (@elder-plinius)**. It is licensed under **AGPL-3.0**, and all original copyright and license terms are preserved. Mirrored for reference and archival purposes — this is not original work of this account. Upstream is the source of truth; see it for the latest version.
+
+---
+
 # CL4R1T4S
 
 AI SYSTEMS TRANSPARENCY AND OBSERVABILITY FOR ALL! Full extracted system prompts, guidelines, and tools from OpenAI, Google, Anthropic, xAI, Perplexity, Cursor, Windsurf, Devin, Manus, Replit, and more – virtually all major AI models + agents! 
